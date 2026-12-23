@@ -1,0 +1,15 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "muse-relay-f",
+  "main": "src/index.js",
+  "compatibility_date": "2026-06-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": true },
+  "d1_databases": [{
+    "binding": "DB",
+    "database_name": "muse-relay-db",
+    "database_id": "5cbba1b8-ee9a-4e14-9ef7-2c35025b1d3d"
+  }],
+  "triggers": { "crons": ["2,7,12,17,22,27,32,37,42,47,52,57 * * * *"] }
+}
